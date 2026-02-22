@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/dashboardFragment">
+
+    <fragment
+        android:id="@+id/dashboardFragment"
+        android:name="com.example.attendanceoffline.ui.dashboard.DashboardFragment"
+        android:label="Dashboard"
+        tools:layout="@layout/fragment_dashboard">
+        <action
+            android:id="@+id/action_dashboard_to_employeeList"
+            app:destination="@id/employeeListFragment" />
+        <action
+            android:id="@+id/action_dashboard_to_markAttendance"
+            app:destination="@id/markAttendanceFragment" />
+        <action
+            android:id="@+id/action_dashboard_to_reports"
+            app:destination="@id/reportsFragment" />
+        <action
+            android:id="@+id/action_dashboard_to_settings"
+            app:destination="@id/settingsFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/employeeListFragment"
+        android:name="com.example.attendanceoffline.ui.employees.EmployeeListFragment"
+        android:label="Employees"
+        tools:layout="@layout/fragment_employee_list">
+        <action
+            android:id="@+id/action_employeeList_to_addEmployee"
+            app:destination="@id/addEmployeeFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addEmployeeFragment"
+        android:name="com.example.attendanceoffline.ui.employees.AddEmployeeFragment"
+        android:label="Add Employee"
+        tools:layout="@layout/fragment_add_employee">
+        <argument
+            android:name="employeeId"
+            app:argType="integer"
+            android:defaultValue="-1" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/markAttendanceFragment"
+        android:name="com.example.attendanceoffline.ui.attendance.MarkAttendanceFragment"
+        android:label="Mark Attendance"
+        tools:layout="@layout/fragment_mark_attendance" />
+
+    <fragment
+        android:id="@+id/reportsFragment"
+        android:name="com.example.attendanceoffline.ui.reports.ReportsFragment"
+        android:label="Reports"
+        tools:layout="@layout/fragment_reports" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.attendanceoffline.ui.settings.SettingsFragment"
+        android:label="Settings"
+        tools:layout="@layout/fragment_settings" />
+
+</navigation>

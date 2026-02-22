@@ -1,0 +1,50 @@
+[
+    {
+        "merged": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-mergeDebugResources-3:\\layout\\fragment_settings.xml",
+        "source": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-main-6:\\layout\\fragment_settings.xml"
+    },
+    {
+        "merged": "com.example.attendanceoffline.app-mergeDebugResources-3:/layout/fragment_mark_attendance.xml",
+        "source": "com.example.attendanceoffline.app-main-6:/layout/fragment_mark_attendance.xml"
+    },
+    {
+        "merged": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-mergeDebugResources-3:\\layout\\item_attendance.xml",
+        "source": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-main-6:\\layout\\item_attendance.xml"
+    },
+    {
+        "merged": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-mergeDebugResources-3:\\layout\\item_employee.xml",
+        "source": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-main-6:\\layout\\item_employee.xml"
+    },
+    {
+        "merged": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-mergeDebugResources-3:\\layout\\fragment_reports.xml",
+        "source": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-main-6:\\layout\\fragment_reports.xml"
+    },
+    {
+        "merged": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-mergeDebugResources-3:\\layout\\fragment_add_employee.xml",
+        "source": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-main-6:\\layout\\fragment_add_employee.xml"
+    },
+    {
+        "merged": "com.example.attendanceoffline.app-mergeDebugResources-3:/layout/fragment_reports.xml",
+        "source": "com.example.attendanceoffline.app-main-6:/layout/fragment_reports.xml"
+    },
+    {
+        "merged": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-mergeDebugResources-3:\\layout\\activity_admin_login.xml",
+        "source": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-main-6:\\layout\\activity_admin_login.xml"
+    },
+    {
+        "merged": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-mergeDebugResources-3:\\layout\\fragment_employee_list.xml",
+        "source": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-main-6:\\layout\\fragment_employee_list.xml"
+    },
+    {
+        "merged": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-mergeDebugResources-3:\\layout\\activity_main.xml",
+        "source": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-main-6:\\layout\\activity_main.xml"
+    },
+    {
+        "merged": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-mergeDebugResources-3:\\layout\\fragment_mark_attendance.xml",
+        "source": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-main-6:\\layout\\fragment_mark_attendance.xml"
+    },
+    {
+        "merged": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-mergeDebugResources-3:\\layout\\fragment_dashboard.xml",
+        "source": "C:\\Users\\ishal\\.gradle\\daemon\\8.6\\com.example.attendanceoffline.app-main-6:\\layout\\fragment_dashboard.xml"
+    }
+]

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Screen Edge Spacing -->
+    <dimen name="screen_padding">16dp</dimen>
+
+    <!-- Component Margins and Padding -->
+    <dimen name="spacing_small">8dp</dimen>
+    <dimen name="spacing_medium">16dp</dimen>
+    <dimen name="spacing_large">24dp</dimen>
+    <dimen name="spacing_xlarge">32dp</dimen>
+
+    <!-- UI Component Dimensions -->
+    <dimen name="card_corner_radius">16dp</dimen>
+    <dimen name="button_height">56dp</dimen>
+    <dimen name="fab_margin">16dp</dimen>
+
+    <!-- Text Sizes -->
+    <dimen name="text_size_small">12sp</dimen>
+    <dimen name="text_size_medium">16sp</dimen>
+    <dimen name="text_size_large">20sp</dimen>
+    <dimen name="text_size_xlarge">24sp</dimen>
+</resources>
